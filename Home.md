@@ -1,3 +1,3 @@
 Welcome to the RawInputProcessor wiki!
 
-Docs:
+Docs: https://github.com/judge2020/RawInputProcessor/wiki/Documentation
